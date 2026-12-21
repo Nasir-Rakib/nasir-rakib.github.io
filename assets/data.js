@@ -4,8 +4,8 @@ const SITE = {
   fullName: 'Mohammad Abu Nasir Rakib',
   role: 'Postdoctoral Research Associate',
   affiliation: 'University of Tennessee, Knoxville',
-  tagline: 'Material Literacy',
-  description: 'Postdoctoral Research Associate, University of Tennessee, Knoxville. Digital fabrication, e-textiles, sustainability, HCI.',
+  tagline: 'Human-AI Interaction',
+  description: 'Postdoctoral Research Associate, University of Tennessee, Knoxville. Human-AI interaction, creativity support tool, digital fabrication, e-textiles, sustainability.',
   headshot: 'images/headshot.png',
   heroImage: 'images/hero-bg.png',
   goatCounterCode: '', // optional free analytics, e.g. 'nasirrakib'
@@ -20,7 +20,7 @@ const SITE = {
   social: [
     { label: 'Scholar', url: 'https://scholar.google.com/citations?hl=en&user=gPfAIVQAAAAJ' },
     { label: 'GitHub', url: 'https://github.com/nasir-rakib' },
-    { label: 'Email', url: 'mailto:mrakib2@utk.edu' }
+    { label: 'Email', url: 'mailto:mxr0164@mavs.uta.edu' }
   ],
 
   hero: {
@@ -38,7 +38,7 @@ const SITE = {
       ', and Postdoctoral Research Associate at the University of Tennessee, Knoxville (through August 2027). My focus is making with ordinary materials: computational textiles, e-textiles, and digital fabrication that make smart and sustainable textile manufacturing more interactive and accessible.'
     ],
     [
-      'I bring textile engineering and computer science training to HCI, and I build what I study, from hand-embroidered liquid crystal displays to thermoplastic kilnforms. I work with makers, and I am eager to collaborate with interdisciplinary teams.'
+      'I bring textile and computer science training to HCI, and I build what I study: embroidered displays that change with light, and kiln-formed plastics shaped by computational design. I work with learners and educators on fabrication and hands-on materials, and I collaborate with interdisciplinary teams.'
     ],
     [
       'Published at ACM CHI, ACM DIS, and Creativity and Cognition, and in peer-reviewed textiles and materials science journals. Open to faculty, lecturer, postdoctoral, and research-scientist opportunities in the 2026–2027 cycle.'
@@ -48,9 +48,9 @@ const SITE = {
   researchAreas: ['HCI', 'Digital Fabrication', 'e-Textiles', 'Sustainability', 'Biomaterials'],
 
   experience: [
-    { dates: '[add start] – August 2027', org: 'University of Tennessee, Knoxville', title: 'Postdoctoral Research Associate' },
-    { dates: 'October 2020 – [add end date]', org: 'Texas Tech University', title: 'Graduate Research Assistant' },
-    { dates: 'August 2019 – September 2020', org: 'Texas Tech University', title: 'Graduate Teaching Assistant' }
+    { dates: 'October 2026 – current', org: 'University of Tennessee, Knoxville', title: 'Postdoctoral Research Associate' },
+    { dates: 'August 2021 – May 2026', org: 'Texas Tech University', title: 'Graduate Research Assistant' },
+    { dates: 'August 2019 – July 2021', org: 'Texas Tech University', title: 'Graduate Research and Teaching Assistant' }
   ],
 
   education: [
@@ -87,30 +87,26 @@ const SITE = {
   ],
 
   publications: [
-    { title: 'Clothing suggestions based on comfort extracted from physiological and emotional parameters', authors: 'Chang, H. J., Rakib, M. A. N., Foysal, M. K. H., & Chong, J. W.', venue: 'International Journal of Clothing Science and Technology, 36(5), 761–775', year: '2024', acceptance: '', link: 'https://www.emerald.com/insight/content/doi/10.1108/ijcst-10-2022-0141/full/html', image: 'images/pubs/clothing-comfort.jpg' },
-    { title: 'BraidFlow: A Flow-annotated Dataset of Kumihimo Braidmaking Activity', authors: 'Zaman, A., Endow, S., Rakib, M. A. N., & Torres, C.', venue: 'ACM Designing Interactive Systems Conference (DIS), pp. 839–855', year: '2023', acceptance: '', link: 'https://dl.acm.org/doi/abs/10.1145/3563657.3596026', image: 'images/pubs/braidflow.png' },
+    { title: 'Proxima: Supporting Skill Development in Crochet through Repertoire Retrieval-Augmented Generation', authors: 'Rakib, M. A. N., & Torres, C.', venue: 'ACM CHI, Coming soon', year: '2027', acceptance: 'Coming soon', link: '', image: 'images/pubs/proxima.png' },
+    { title: 'Beadle: Exploring, Perceiving, and Redesigning Thermoplastic Materials using Fuse Beads', authors: 'Gardner, M. J., Rakib, M. A. N., & Torres, C.', venue: 'ACM Creativity and Cognition (C&C), pp. 457–471', year: '2026', acceptance: '', link: 'https://dl.acm.org/doi/10.1145/3803784.3807542', image: 'images/pubs/beadle.png' },
+    { title: 'TuneCatalogs: Capturing the Goldilocks Zone by Framing Opportunistic Tuning Practices', authors: 'Rakib, M. A. N., & Torres, C.', venue: 'ACM Designing Interactive Systems Conference (DIS), pp. 2585–2601', year: '2025', acceptance: '', link: 'https://dl.acm.org/doi/10.1145/3715336.3735827', image: 'images/pubs/tunecatalog.png' },
+    { title: 'Clothing suggestions based on comfort extracted from physiological and emotional parameters', authors: 'Chang, H. J., Rakib, M. A. N., Foysal, M. K. H., & Chong, J. W.', venue: 'International Journal of Clothing Science and Technology, 36(5), 761–775', year: '2024', acceptance: '', link: 'https://www.emerald.com/insight/content/doi/10.1108/ijcst-10-2022-0141/full/html', image: 'images/pubs/Comfort.png' },
+    { title: 'BraidFlow: A Flow-annotated Dataset of Kumihimo Braidmaking Activity', authors: 'Zaman, A., Endow, S., Rakib, M. A. N., & Torres, C.', venue: 'ACM Designing Interactive Systems Conference (DIS), pp. 839–855', year: '2023', acceptance: '', link: 'https://dl.acm.org/doi/abs/10.1145/3563657.3596026', image: 'images/pubs/Braidflow.png' },
     { title: 'Thermoplastic Kilnforms: Extending Glass Kilnforming Techniques to Thermoplastic Materials using Ontology-Driven Design', authors: 'Rakib, M. A. N., Scidmore, J., Ginsberg, J., & Torres, C.', venue: 'ACM Designing Interactive Systems Conference (DIS), pp. 263–281', year: '2023', acceptance: '', link: 'https://dl.acm.org/doi/abs/10.1145/3563657.3596027', image: 'images/pubs/kilnform.png' },
-    { title: 'An Exploration of Transformative Learning Applied to the Triple Bottom Line of Sustainability for Fashion Consumers', authors: 'Chang, H. J., Rakib, N., & Min, J.', venue: 'Sustainability, 15(12), 9300', year: '2023', acceptance: '', link: 'https://www.mdpi.com/2071-1050/15/12/9300', image: 'images/pubs/transformative-learning.jpg' },
-    { title: 'Embr: A Creative Framework for Hand Embroidered Liquid Crystal Textile Displays', authors: 'Endow, S., Rakib, M. A. N., Srivastava, A., Rastegarpouyani, S., & Torres, C.', venue: 'ACM CHI Conference on Human Factors in Computing Systems, pp. 1–14', year: '2022', acceptance: '', link: 'https://dl.acm.org/doi/abs/10.1145/3491102.3502117', image: 'images/pubs/embr.png' },
-    { title: 'Effective sustainability messages triggering consumer emotion and action: An application of the social cognitive theory and the dual-process model', authors: 'Rakib, M. A. N., Chang, H. J., & Jones, R. P.', venue: 'Sustainability, 14(5), 2505', year: '2022', acceptance: '', link: 'https://www.mdpi.com/2071-1050/14/5/2505', image: 'images/pubs/sustainability-messages.jpg' },
-    { title: 'A typology of online shopping consumers and its relation to online shopping perception and obsession (Conference Abstract)', authors: 'Chang, H. J., Dokko, J., Min, J., & Rakib, M. A. N.', venue: 'International Textile and Apparel Association Annual Conference Proceedings, Vol. 77, No. 1', year: '2020', acceptance: '', link: 'https://www.iastatedigitalpress.com/itaa/article/id/9484/', image: 'images/pubs/online-shopping.jpg' },
-    { title: 'Mechanical Properties of Weft-Knitted Spacer Fabrics Integrated with Silica Aerogels', authors: 'Rashedul Islam, S., Weidong, Y., Jinhua, J., & Abu Nasir Rakib, M.', venue: 'Journal of Donghua University (English Edition), 36(6)', year: '2019', acceptance: '', link: 'https://www.researchgate.net/profile/Syed-Rashedul-Islam/publication/338498008_Mechanical_Properties_of_Weft-Knitted_Spacer_Fabrics_Integrated_with_Silica_Aerogels/links/6419725592cfd54f8418ac11/Mechanical-Properties-of-Weft-Knitted-Spacer-Fabrics-Integrated-with-Silica-Aerogels.pdf', image: 'images/pubs/silica-aerogels.jpg' }
+    { title: 'Embr: A Creative Framework for Hand Embroidered Liquid Crystal Textile Displays', authors: 'Endow, S., Rakib, M. A. N., Srivastava, A., Rastegarpouyani, S., & Torres, C.', venue: 'ACM CHI Conference on Human Factors in Computing Systems, pp. 1–14', year: '2022', acceptance: '', link: 'https://dl.acm.org/doi/abs/10.1145/3491102.3502117', image: 'images/pubs/Embr.png' },
+    { title: 'Effective sustainability messages triggering consumer emotion and action: An application of the social cognitive theory and the dual-process model', authors: 'Rakib, M. A. N., Chang, H. J., & Jones, R. P.', venue: 'Sustainability, 14(5), 2505', year: '2022', acceptance: '', link: 'https://www.mdpi.com/2071-1050/14/5/2505', image: 'images/pubs/Sustainablility.png' }
   ],
 
   fullPublicationsUrl: 'https://scholar.google.com/citations?hl=en&user=gPfAIVQAAAAJ&view_op=list_works&sortby=pubdate',
 
-  portfolio: [
-    { image: 'images/portfolio/proxima.png', caption: 'Proxima: crochet activity steering system', height: 220 },
-    { image: 'images/portfolio/display.png', caption: 'Embroidery stitch samples on liquid crystal textile', height: 260 },
-    { image: 'images/portfolio/beadle.png', caption: 'Beadle: 3D-printed sensing prototypes', height: 260 },
-    { image: 'images/portfolio/freestanding.png', caption: 'Freestanding thermoplastic forms (ABS and PC)', height: 180 },
-    { image: 'images/portfolio/tunecatalog.png', caption: 'Tune catalog', height: 240 }
-  ],
+  portfolio: [], // to be added later: { image, caption, height }
+  portfolioPdf: 'files/portfolio.pdf',
 
-  news: [
-    { date: 'Aug 2026', text: 'Placeholder: Completed Ph.D. at UT Arlington.' },
-    { date: 'Sep 2026', text: 'Placeholder: Started as Postdoctoral Research Associate at UT Knoxville.' },
-    { date: 'Oct 2026', text: 'Placeholder: Paper accepted at [venue].' },
-    { date: 'Nov 2026', text: 'Placeholder: Invited talk.' }
+    news: [
+    { date: 'Dec 2026', text: '🎉 My paper "Proxima: Supporting Skill Development in Crochet through Repertoire Retrieval-Augmented Generation" was accepted to CHI 2027. See you in Pittsburgh!' },
+    { date: '2026', text: 'A co-authored paper received an Honorable Mention (top 5%) at ACM Creativity and Cognition (C&C).' },
+    { date: '2026', text: 'A co-authored paper was accepted to ACM Creativity and Cognition (C&C).' },
+    { date: 'Oct 2026', text: 'Started as Postdoctoral Research Associate at the University of Tennessee, Knoxville.' },
+    { date: 'Aug 2026', text: '🎉 Defended and completed my Ph.D. in Human-Computer Interaction at UT Arlington.' }
   ]
 };

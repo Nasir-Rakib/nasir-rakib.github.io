@@ -1,10 +1,10 @@
 /* The single page: decides which components appear and in what order. */
+const render = (name, site) =>
+  typeof Components[name] === 'function' ? Components[name](site) : (console.warn(`Missing component: ${name}`), '');
+
 const HomePage = site =>
-  Components.Sidebar(site) +
+  render('Sidebar', site) +
   `<main class="main">
-    ${Components.Hero(site)}
-    ${Components.About(site)}
-    ${Components.Publications(site)}
-    ${Components.Portfolio(site)}
+    ${['Hero', 'About', 'Publications', 'Portfolio'].map(n => render(n, site)).join('')}
   </main>` +
-  Components.News(site);
+  render('News', site);

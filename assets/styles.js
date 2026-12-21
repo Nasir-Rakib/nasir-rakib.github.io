@@ -44,6 +44,17 @@ h3{font-family:var(--serif);font-size:1.9rem;margin:0 0 24px}
 .pub .authors{font-size:.72rem;color:var(--muted);margin:0 0 6px}
 .pub .meta{font-size:.72rem;display:flex;flex-wrap:wrap;gap:4px 10px}
 .pub .tag{background:var(--side);padding:1px 8px;border-radius:10px}
+.pub .thumb{position:relative}
+a.thumb{cursor:pointer}
+a.thumb:hover img{transform:scale(1.04)}
+.pub .thumb img{transition:transform .25s}
+.pub .thumb:active{opacity:.8}
+.visited-badge{display:none;position:absolute;top:8px;right:8px;background:var(--accent);color:#fff;font-size:.68rem;font-weight:700;padding:2px 9px;border-radius:10px}
+.pub.visited{border-color:var(--accent)}
+.pub.visited .visited-badge{display:block}
+.pub.visited h5{color:var(--accent)}
+.pub-note{margin:22px 0 0;font-size:.85rem;color:var(--muted);font-weight:700}
+.pub-note a{font-weight:700}
 
 .grid{columns:2;column-gap:20px}
 .card{break-inside:avoid;margin:0 0 20px}
