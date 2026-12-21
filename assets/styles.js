@@ -28,7 +28,7 @@ h3{font-family:var(--serif);font-size:1.9rem;margin:0 0 24px}
 .hero-text{flex:1}
 .hero h2{font-family:var(--serif);font-size:2.6rem;line-height:1.15;margin:0 0 14px}
 .hero p{color:#444;max-width:30rem}
-.hero-img{flex:0 0 34%;max-width:320px;height:260px;border-radius:4px;
+.hero-img{flex:0 0 52%;max-width:560px;height:300px;border-radius:4px;
   background:repeating-linear-gradient(45deg,#d6dff0 0 10px,#e6ecf7 10px 20px),#dde5f3;overflow:hidden}
 .hero-img img{width:100%;height:100%;object-fit:cover;display:block}
 .btn{display:inline-block;border:1px solid var(--ink);color:var(--ink);padding:9px 20px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;margin-top:12px}
