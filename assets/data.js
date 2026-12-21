@@ -7,7 +7,7 @@ const SITE = {
   tagline: 'Human-AI Interaction',
   description: 'Postdoctoral Research Associate, University of Tennessee, Knoxville. Human-AI interaction, creativity support tool, digital fabrication, e-textiles, sustainability.',
   headshot: 'images/headshot.png',
-  heroImage: 'images/hero-bg.png',
+  heroImage: 'images/BG2.png',
   goatCounterCode: '', // optional free analytics, e.g. 'nasirrakib'
 
   nav: [
