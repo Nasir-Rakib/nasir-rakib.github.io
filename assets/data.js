@@ -64,8 +64,6 @@ const SITE = {
     'Honorable Mention (top 5% of accepted papers), ACM Creativity and Cognition (C&C) 2026, for "Beadle: Exploring, Perceiving, and Redesigning Thermoplastic Materials using Fuse Beads" (2026)',
     'Runner-up, Graduate Best Paper Award, Academy of Marketing / American Collegiate Retailing Association (ACRA/AMA) (2021)',
     'Sara Douglas Doctoral Fellowship, International Textile and Apparel Association (ITAA) (2021)',
-    'Sweden-Bangladesh Sponsored Travel Grant (2021)',
-    'Presidential Doctoral Excellence Research Award (Spring), Texas Tech University (2020)',
     'Oris Glisson Fellowship for Outstanding Beginning Master\'s Student, International Textile and Apparel Association (ITAA) (2020)',
     'Helen DeVitt Jones Graduate Fellowship, Graduate School, Texas Tech University (2019–2021)'
   ],
