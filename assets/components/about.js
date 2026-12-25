@@ -21,10 +21,12 @@ Components.About = site => {
   <h4 class="sub">Organization Involvement</h4>
   <ul class="entries">${site.involvement.map(entry).join('')}</ul>
 
-  <h4 class="sub">Skills &amp; Expertise</h4>
-  <table class="skills">
-    <thead><tr><th>Areas</th><th>Tools / Technologies</th></tr></thead>
-    <tbody>${site.skills.map(s => `<tr><td>${esc(s.area)}</td><td>${esc(s.tools)}</td></tr>`).join('')}</tbody>
-  </table>
+ 
 </section>`;
 };
+
+//  <h4 class="sub">Skills &amp; Expertise</h4>
+//   <table class="skills">
+//     <thead><tr><th>Areas</th><th>Tools / Technologies</th></tr></thead>
+//     <tbody>${site.skills.map(s => `<tr><td>${esc(s.area)}</td><td>${esc(s.tools)}</td></tr>`).join('')}</tbody>
+//   </table>

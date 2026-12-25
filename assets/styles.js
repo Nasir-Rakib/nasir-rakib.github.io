@@ -22,7 +22,7 @@ a{color:var(--accent);text-decoration:none}
 .social{margin-top:auto;padding-top:30px;display:flex;gap:14px;font-size:.78rem}
 
 .main{margin:0 var(--rw) 0 var(--lw);padding:0 56px 80px}
-section{padding:70px 0 20px}
+section{padding:36px 0 20px}
 h3{font-family:var(--serif);font-size:1.9rem;margin:0 0 24px}
 .hero{display:flex;align-items:center;min-height:340px;padding:50px 40px;margin-top:30px;border-radius:6px;background-size:cover;background-position:center;background-color:#EFF2F8}
 .hero-text{flex:1}
